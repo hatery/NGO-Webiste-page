@@ -4,7 +4,7 @@
 # Jeevan Jyoti – NGO & Charity Website
 
 ## About the Project
-Jeevan Jyoti is a modern and responsive NGO and charity website developed using HTML, CSS, and JavaScript.
+Jeevan Jyoti is a modern and responsive NGO and charity website developed using HTML, CSS.
 
 The main purpose of this project is to spread awareness about social causes and encourage people to support underprivileged communities through education, food support, and healthcare.
 
